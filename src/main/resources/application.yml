@@ -1,0 +1,44 @@
+server:
+  port: 8443
+  ssl:
+    key-store: ${SSL_KEYSTORE_PATH}
+    key-store-password: ${SSL_KEYSTORE_PASSWORD}
+    key-store-type: PKCS12
+    key-alias: ${SSL_KEY_ALIAS}
+
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    defer-datasource-initialization: true 
+    hibernate:
+      ddl-auto: validate 
+    show-sql: false 
+    properties:
+      hibernate:
+        format_sql: false
+
+  
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+  
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write_dates_as_timestamps: false
+
+logging:
+  config: classpath:log4j2-spring.xml
+  level:
+    org.springframework: INFO
+    org.axolotlj.iotcart: DEBUG

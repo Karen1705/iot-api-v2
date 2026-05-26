@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FindBugsFilter>
+
+    
+
+    
+    <Match>
+        <Bug pattern="IS2_INCONSISTENT_SYNC"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="DC_DOUBLECHECK"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="DL_SYNCHRONIZATION_ON_BOOLEAN"/>
+    </Match>
+    <Match>
+        <Bug pattern="DL_SYNCHRONIZATION_ON_BOXED_PRIMITIVE"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="STCAL_STATIC_CALENDAR_INSTANCE"/>
+    </Match>
+    <Match>
+        <Bug pattern="STCAL_STATIC_SIMPLE_DATE_FORMAT_INSTANCE"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="MSF_MUTABLE_SERVLET_FIELD"/>
+    </Match>
+
+
+    
+
+    
+    <Match>
+        <Bug pattern="NP_NULL_ON_SOME_PATH"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="NP_NULL_ON_SOME_PATH_EXCEPTION"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="NP_NULL_PARAM_DEREF"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="NP_ALWAYS_NULL"/>
+    </Match>
+
+
+    
+
+    
+    <Match>
+        <Bug pattern="EC_UNRELATED_TYPES"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="RV_RETURN_VALUE_IGNORED_BAD_PRACTICE"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="BC_IMPOSSIBLE_CAST"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="DMI_COLLECTIONS_SHOULD_NOT_CONTAIN_THEMSELVES"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="DMI_INVOKING_TOSTRING_ON_ARRAY"/>
+    </Match>
+
+
+    
+
+    
+    <Match>
+        <Bug pattern="HRS_REQUEST_PARAMETER_TO_HTTP_HEADER"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="PT_RELATIVE_PATH_TRAVERSAL"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="DMI_CONSTANT_DB_PASSWORD"/>
+    </Match>
+    <Match>
+        <Bug pattern="DMI_EMPTY_DB_PASSWORD"/>
+    </Match>
+
+
+    
+
+    
+    <Match>
+        <Bug pattern="SBSC_USE_STRINGBUFFER_CONCATENATION"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="SS_SHOULD_BE_STATIC"/>
+    </Match>
+
+
+    
+
+    
+    <Match>
+        <Bug pattern="SE_NO_SERIALVERSIONUID"/>
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="EQ_COMPARETO_USE_OBJECT_EQUALS" />
+    </Match>
+
+    
+    <Match>
+        <Bug pattern="BC_UNCONFIRMED_CAST" />
+    </Match>
+    <Match>
+        <Bug pattern="BC_UNCONFIRMED_CAST_OF_RETURN_VALUE" />
+    </Match>
+
+</FindBugsFilter>
